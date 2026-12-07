@@ -443,7 +443,7 @@ GEM
       regexp_parser (>= 2.0)
       rubocop (~> 1.86, >= 1.86.2)
     ruby-progressbar (1.13.0)
-    rubyzip (3.7.0)
+    rubyzip (3.7.1)
     sass-embedded (1.107.1)
       google-protobuf (~> 4.31)
       rake (~> 13.3)
@@ -467,7 +467,7 @@ GEM
       tilt
     securerandom (0.4.1)
     select2-rails (4.0.13)
-    selenium-webdriver (4.53.0)
+    selenium-webdriver (4.54.0)
       base64 (~> 0.2)
       logger (~> 1.4)
       rubyzip (>= 1.2.2, < 4.0)
