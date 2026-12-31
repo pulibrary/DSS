@@ -351,6 +351,11 @@ select::-ms-expand {
     color: #6c757d;
 }
 
+.facets {
+  // Our primary-only theme omits the success token used by Blacklight.
+  --bl-facet-active-bg: var(--bs-success, var(--bs-green));
+}
+
 .accordion-header {
   width: 100%;
 }
